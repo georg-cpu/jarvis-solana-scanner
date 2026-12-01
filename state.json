@@ -1,50 +1,86 @@
 {
-  "checked_at_utc": "2026-11-30T23:40:09+00:00",
-  "discovered_addresses": 121,
-  "new_pools_sampled": 84,
+  "checked_at_utc": "2026-12-01T12:23:22+00:00",
+  "discovered_addresses": 128,
+  "new_pools_sampled": 92,
   "gecko_source_counts": {
     "new_pools": 60,
     "trending_pools": 40
   },
   "dex_coverage": {
-    "pumpswap": 50,
-    "raydium": 8,
+    "pumpswap": 51,
+    "raydium": 7,
     "meteora": 7
   },
-  "pairs": 128,
-  "qualified": 13,
+  "pairs": 131,
+  "qualified": 6,
   "candidates": [
     {
-      "address": "DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump",
-      "symbol": "ILLAMA",
-      "pool": "7Y99jdLePEcZHggkou757nhv1KGU4VYzfKqrKkGgtw7c",
+      "address": "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump",
+      "symbol": "FI",
+      "pool": "T8Mb3thRLA6TrrVfV1FKpBvKs2pYiuhkvCjY3Y7gxSZ",
       "dex": "pumpswap",
-      "url": "https://dexscreener.com/solana/7y99jdlepeczhggkou757nhv1kgu4vyzfkqrkkggtw7c",
-      "market_cap_usd": 530744.0,
-      "liquidity_usd": 51932.55,
-      "volume_h1_usd": 168906.17,
-      "buys_h1": 10548,
-      "sells_h1": 5451,
-      "price_change_h1_pct": 30.4,
-      "score": 86.1,
+      "url": "https://dexscreener.com/solana/t8mb3thrla6trrvfv1fkpbvks2pyiuhkvcjy3y7gxsz",
+      "market_cap_usd": 925216.0,
+      "liquidity_usd": 71652.65,
+      "volume_h1_usd": 118015.35,
+      "buys_h1": 3641,
+      "sells_h1": 985,
+      "price_change_h1_pct": -1.78,
+      "score": 71.3,
       "signal": {
         "status": "NO TRADE",
         "reason": "OHLCV unavailable or API error"
       }
     },
     {
-      "address": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
-      "symbol": "GROKTIMUS",
-      "pool": "2ubbtHUHAP2oQd9619SKz3nQCFXWSfLQYn4MoPNYQZJf",
+      "address": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
+      "symbol": "Pois",
+      "pool": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
       "dex": "pumpswap",
-      "url": "https://dexscreener.com/solana/2ubbthuhap2oqd9619skz3nqcfxwsflqyn4mopnyqzjf",
-      "market_cap_usd": 1745214.0,
-      "liquidity_usd": 101294.53,
-      "volume_h1_usd": 89736.95,
-      "buys_h1": 5159,
-      "sells_h1": 3812,
-      "price_change_h1_pct": 41.2,
-      "score": 70.2,
+      "url": "https://dexscreener.com/solana/3qcizdvg6geu9jr3f57het9fdvukej4zv5zejhmdmpxl",
+      "market_cap_usd": 1135439.0,
+      "liquidity_usd": 95673.74,
+      "volume_h1_usd": 101223.39,
+      "buys_h1": 655,
+      "sells_h1": 524,
+      "price_change_h1_pct": 34.44,
+      "score": 67.7,
+      "signal": {
+        "status": "NO TRADE",
+        "reason": "OHLCV unavailable or API error"
+      }
+    },
+    {
+      "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "symbol": "USELESS",
+      "pool": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+      "dex": "raydium",
+      "url": "https://dexscreener.com/solana/q2sphpduwfmg7m7wwrqklrn619caucfrsmhvjffodsp",
+      "market_cap_usd": 94107468.0,
+      "liquidity_usd": 2713521.11,
+      "volume_h1_usd": 79020.44,
+      "buys_h1": 227,
+      "sells_h1": 147,
+      "price_change_h1_pct": 4.34,
+      "score": 47.5,
+      "signal": {
+        "status": "NO TRADE",
+        "reason": "OHLCV unavailable or API error"
+      }
+    },
+    {
+      "address": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+      "symbol": "TROLL",
+      "pool": "4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama",
+      "dex": "pumpswap",
+      "url": "https://dexscreener.com/solana/4w2cysotx6czaugmmwg13hdpy4qemg2czekyeqyk9ama",
+      "market_cap_usd": 26151193.0,
+      "liquidity_usd": 2056269.87,
+      "volume_h1_usd": 18652.97,
+      "buys_h1": 41,
+      "sells_h1": 38,
+      "price_change_h1_pct": 1.77,
+      "score": 41.6,
       "signal": {
         "status": "NO TRADE",
         "reason": "OHLCV unavailable or API error"
@@ -56,49 +92,13 @@
       "pool": "D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt",
       "dex": "pumpswap",
       "url": "https://dexscreener.com/solana/d4vs4btfsrrpaew5ulskxbsgstxyqkgrjiokfnmwshkt",
-      "market_cap_usd": 600945.0,
-      "liquidity_usd": 68367.45,
-      "volume_h1_usd": 108904.29,
-      "buys_h1": 1507,
-      "sells_h1": 1075,
-      "price_change_h1_pct": 23.96,
-      "score": 63.2,
-      "signal": {
-        "status": "NO TRADE",
-        "reason": "OHLCV unavailable or API error"
-      }
-    },
-    {
-      "address": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
-      "symbol": "HYPE",
-      "pool": "6oQ9wVex4mKZti2GsGCfD8FWTMMC9PLQkztRU5cd6MK8",
-      "dex": "meteora",
-      "url": "https://dexscreener.com/solana/6oq9wvex4mkzti2gsgcfd8fwtmmc9plqkztru5cd6mk8",
-      "market_cap_usd": 74411.0,
-      "liquidity_usd": 546907.99,
-      "volume_h1_usd": 297746.44,
-      "buys_h1": 429,
-      "sells_h1": 274,
-      "price_change_h1_pct": 1.84,
-      "score": 52.9,
-      "signal": {
-        "status": "NO TRADE",
-        "reason": "OHLCV unavailable or API error"
-      }
-    },
-    {
-      "address": "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump",
-      "symbol": "KarenBench",
-      "pool": "8GhU9seoX3SkwthDMDz9gLnR8tasbsZjfYcMfXZtyUyL",
-      "dex": "pumpswap",
-      "url": "https://dexscreener.com/solana/8ghu9seox3skwthdmdz9glnr8tasbszjfycmfxztyuyl",
-      "market_cap_usd": 4465471.0,
-      "liquidity_usd": 167659.84,
-      "volume_h1_usd": 60745.52,
-      "buys_h1": 6110,
-      "sells_h1": 4220,
-      "price_change_h1_pct": 8.88,
-      "score": 52.4,
+      "market_cap_usd": 521792.0,
+      "liquidity_usd": 64863.26,
+      "volume_h1_usd": 17513.54,
+      "buys_h1": 330,
+      "sells_h1": 228,
+      "price_change_h1_pct": -7.86,
+      "score": 37.2,
       "signal": {
         "status": "NO TRADE",
         "reason": "OHLCV unavailable or API error"
@@ -107,11 +107,11 @@
   ],
   "errors": [
     "Gecko trending_pools page 3: HTTPError",
-    "OHLCV ILLAMA: HTTPError: HTTP Error 429: Too Many Requests",
-    "OHLCV GROKTIMUS: HTTPError: HTTP Error 429: Too Many Requests",
-    "OHLCV INFINITE: HTTPError: HTTP Error 429: Too Many Requests",
-    "OHLCV HYPE: HTTPError: HTTP Error 429: Too Many Requests",
-    "OHLCV KarenBench: HTTPError: HTTP Error 429: Too Many Requests"
+    "OHLCV FI: HTTPError: HTTP Error 429: Too Many Requests",
+    "OHLCV Pois: HTTPError: HTTP Error 429: Too Many Requests",
+    "OHLCV USELESS: HTTPError: HTTP Error 429: Too Many Requests",
+    "OHLCV TROLL: HTTPError: HTTP Error 429: Too Many Requests",
+    "OHLCV INFINITE: HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "limitations": [
     "Discovery combines DEX Screener promotion feeds and GeckoTerminal sampled new/trending pools; NOT whole-market coverage",
