@@ -1,71 +1,40 @@
 # JARVIS SOLANA TREND SCANNER v2
-Проверка UTC: 2026-12-05T00:08:58+00:00
-Открити: 159 | Нови пулове (извадка): 116 | Двойки: 165 | Филтър: 19
+Проверка UTC: 2026-12-05T08:05:44+00:00
+Открити: 99 | Нови пулове (извадка): 58 | Двойки: 102 | Филтър: 2
 
 **Внимание: всички токени са с НЕПРОВЕРЕН on-chain rug риск. Нивата не са препоръки за сделки.**
 
 ### DEX coverage (observed tokens, not complete market)
-- pumpswap: 58
-- raydium: 22
-- meteora: 6
-- orca: 5
+- pumpswap: 35
+- raydium: 3
+- meteora: 2
 
-## 1. WETH — NO TRADE
-Mint: `7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs`
-Pool: `HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF` | DEX: orca
-Liquidity: $3,002,332 | Cap/FDV: $122,539,783 | Volume 1h: $7,247,999
-Buys/sells 1h: 4399/3140 | Change 1h: +1.8%
+## 1. VOLTAGEMS — NO TRADE
+Mint: `AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump`
+Pool: `3uhgCHa9eFLpJM3Adqj7zJyqfdGwY43vBvwmWpqMkb9E` | DEX: pumpswap
+Liquidity: $17,766 | Cap/FDV: $80,130 | Volume 1h: $87,885
+Buys/sells 1h: 1014/956 | Change 1h: -5.2%
 Status reason: OHLCV unavailable or API error
 ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/hktfl7iwgkt5qhjywqkcdnzxscoh811k7akrmzjkccef
+Source: https://dexscreener.com/solana/3uhgcha9eflpjm3adqj7zjyqfdgwy43vbvwmwpqmkb9e
 Holder risk / authorities / sellability: UNKNOWN
 
-## 2. ELLABOT — NO TRADE
-Mint: `6WYjEQEAn1c4b9XJESmLfCDG9fWDsFTVXccGA9vHmoon`
-Pool: `BFMUWgvMTJstqwqoKsP7ResNDXmqpTh2Lw4Uyj3njLoY` | DEX: pumpswap
-Liquidity: $76,630 | Cap/FDV: $42,481,677 | Volume 1h: $10,344
-Buys/sells 1h: 84/17 | Change 1h: +22.3%
+## 2. QBTC — NO TRADE
+Mint: `HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump`
+Pool: `2RSfpku7fRSoB964TsJWNXm3zc1NS89UmNXK6DQETahr` | DEX: pumpswap
+Liquidity: $62,869 | Cap/FDV: $924,960 | Volume 1h: $37,689
+Buys/sells 1h: 7306/4624 | Change 1h: +17.9%
 Status reason: OHLCV unavailable or API error
 ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/bfmuwgvmtjstqwqoksp7resndxmqpth2lw4uyj3njloy
-Holder risk / authorities / sellability: UNKNOWN
-
-## 3. FLOAT — NO TRADE
-Mint: `Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr`
-Pool: `FJk9sajdc2Q4heRPPu3yLzkmf2ZByZkpiHQLv9e2bn5A` | DEX: raydium
-Liquidity: $166,654 | Cap/FDV: $1,077,082 | Volume 1h: $18,213
-Buys/sells 1h: 89/20 | Change 1h: -7.0%
-Status reason: OHLCV unavailable or API error
-ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/fjk9sajdc2q4herppu3ylzkmf2zbyzkpihqlv9e2bn5a
-Holder risk / authorities / sellability: UNKNOWN
-
-## 4. QI — NO TRADE
-Mint: `9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump`
-Pool: `BW6QDjTJVoAZ54niFH7Wr7fcKBWcx6VHpmESXJ8FguUp` | DEX: pumpswap
-Liquidity: $118,706 | Cap/FDV: $3,135,446 | Volume 1h: $37,108
-Buys/sells 1h: 6246/2946 | Change 1h: +0.4%
-Status reason: OHLCV unavailable or API error
-ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/bw6qdjtjvoaz54nifh7wr7fckbwcx6vhpmesxj8fguup
-Holder risk / authorities / sellability: UNKNOWN
-
-## 5. ZEC — NO TRADE
-Mint: `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS`
-Pool: `GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm` | DEX: orca
-Liquidity: $3,180,509 | Cap/FDV: $22,282 | Volume 1h: $2,728,717
-Buys/sells 1h: 2614/1921 | Change 1h: +1.4%
-Status reason: OHLCV unavailable or API error
-ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/gthkh8s82zr8gtsfz1duu6wfdxhy59wpmshxzg5zjipm
+Source: https://dexscreener.com/solana/2rsfpku7frsob964tsjwnxm3zc1ns89umnxk6dqetahr
 Holder risk / authorities / sellability: UNKNOWN
 
 ### Data errors
-- OHLCV WETH: HTTPError: HTTP Error 429: Too Many Requests
-- OHLCV ELLABOT: HTTPError: HTTP Error 429: Too Many Requests
-- OHLCV FLOAT: HTTPError: HTTP Error 429: Too Many Requests
-- OHLCV QI: HTTPError: HTTP Error 429: Too Many Requests
-- OHLCV ZEC: HTTPError: HTTP Error 429: Too Many Requests
+- Gecko trending_pools page 1: HTTPError
+- Gecko trending_pools page 2: HTTPError
+- Gecko trending_pools page 3: HTTPError
+- OHLCV VOLTAGEMS: HTTPError: HTTP Error 429: Too Many Requests
+- OHLCV QBTC: HTTPError: HTTP Error 429: Too Many Requests
 
 ## ☕ Почерпи ме с кафе
 
