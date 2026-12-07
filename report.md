@@ -1,72 +1,72 @@
 # JARVIS SOLANA TREND SCANNER v2
-Проверка UTC: 2026-12-07T02:52:13+00:00
-Открити: 130 | Нови пулове (извадка): 87 | Двойки: 134 | Филтър: 17
+Проверка UTC: 2026-12-07T13:06:34+00:00
+Открити: 119 | Нови пулове (извадка): 90 | Двойки: 128 | Филтър: 12
 
 **Внимание: всички токени са с НЕПРОВЕРЕН on-chain rug риск. Нивата не са препоръки за сделки.**
 
 ### DEX coverage (observed tokens, not complete market)
-- pumpswap: 49
-- raydium: 15
-- meteora: 3
+- pumpswap: 48
+- meteora: 10
+- raydium: 9
 - orca: 3
 
-## 1. LAURA — NO TRADE
+## 1. BITCOINER — NO TRADE
+Mint: `CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH`
+Pool: `GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn` | DEX: pumpswap
+Liquidity: $48,641 | Cap/FDV: $280,487 | Volume 1h: $102,160
+Buys/sells 1h: 1067/717 | Change 1h: +35.7%
+Status reason: OHLCV unavailable or API error
+ENTRY / SL / TP: NOT CONFIRMED — no invented prices
+Source: https://dexscreener.com/solana/gjekrkpqleywah8spviksbdxsqbja3tbsihwih4mebnn
+Holder risk / authorities / sellability: UNKNOWN
+
+## 2. TMC — NO TRADE
+Mint: `8xjMAdd3KKKAgKQdhBrrX92EJgZXZoYRjZ2ZLSZaUqgZ`
+Pool: `51cSLtSRfLhmDnKgzpbXjNkunVdSnxEnLv2s6mYH5rKq` | DEX: meteora
+Liquidity: $36,019 | Cap/FDV: $20,385 | Volume 1h: $64,500
+Buys/sells 1h: 342/181 | Change 1h: +28.5%
+Status reason: OHLCV unavailable or API error
+ENTRY / SL / TP: NOT CONFIRMED — no invented prices
+Source: https://dexscreener.com/solana/51csltsrflhmdnkgzpbxjnkunvdsnxenlv2s6myh5rkq
+Holder risk / authorities / sellability: UNKNOWN
+
+## 3. STONK — NO TRADE
+Mint: `6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx`
+Pool: `AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg` | DEX: orca
+Liquidity: $769,648 | Cap/FDV: $46,416,016 | Volume 1h: $43,312
+Buys/sells 1h: 84/10 | Change 1h: -3.3%
+Status reason: OHLCV unavailable or API error
+ENTRY / SL / TP: NOT CONFIRMED — no invented prices
+Source: https://dexscreener.com/solana/afrddtgywcveqb1gxcahr8i48o6qtxyqksdvkeludehg
+Holder risk / authorities / sellability: UNKNOWN
+
+## 4. neet — NO TRADE
+Mint: `Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump`
+Pool: `5wNu5QhdpRGrL37ffcd6TMMqZugQgxwafgz477rShtHy` | DEX: pumpswap
+Liquidity: $1,145,856 | Cap/FDV: $20,173,115 | Volume 1h: $23,384
+Buys/sells 1h: 110/28 | Change 1h: -3.5%
+Status reason: OHLCV unavailable or API error
+ENTRY / SL / TP: NOT CONFIRMED — no invented prices
+Source: https://dexscreener.com/solana/5wnu5qhdprgrl37ffcd6tmmqzugqgxwafgz477rshthy
+Holder risk / authorities / sellability: UNKNOWN
+
+## 5. LAURA — NO TRADE
 Mint: `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
 Pool: `bFFhKc4dHsiBBzgC4NkGWoWvmTQBJkq2NXTFS73PAHN` | DEX: pumpswap
-Liquidity: $150,086 | Cap/FDV: $4,699,626 | Volume 1h: $215,471
-Buys/sells 1h: 5111/2846 | Change 1h: +58.2%
+Liquidity: $139,604 | Cap/FDV: $3,995,070 | Volume 1h: $57,032
+Buys/sells 1h: 6823/3581 | Change 1h: +4.5%
 Status reason: OHLCV unavailable or API error
 ENTRY / SL / TP: NOT CONFIRMED — no invented prices
 Source: https://dexscreener.com/solana/bffhkc4dhsibbzgc4nkgwowvmtqbjkq2nxtfs73pahn
 Holder risk / authorities / sellability: UNKNOWN
 
-## 2. SCHROD — NO TRADE
-Mint: `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-Pool: `JCdUsEnmiR6EdBcoULLXqutLgSbfxS3cL7ptHZtE9UUf` | DEX: pumpswap
-Liquidity: $41,948 | Cap/FDV: $398,783 | Volume 1h: $114,003
-Buys/sells 1h: 2976/534 | Change 1h: +13.5%
-Status reason: OHLCV unavailable or API error
-ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/jcdusenmir6edbcoullxqutlgsbfxs3cl7pthzte9uuf
-Holder risk / authorities / sellability: UNKNOWN
-
-## 3. AVA — NO TRADE
-Mint: `DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump`
-Pool: `GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k` | DEX: raydium
-Liquidity: $1,021,248 | Cap/FDV: $8,896,779 | Volume 1h: $798,670
-Buys/sells 1h: 2690/2085 | Change 1h: +32.5%
-Status reason: OHLCV unavailable or API error
-ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/gjvw8jqspkg5ogjyd3zozfaejsshtajs5zfrext8l12k
-Holder risk / authorities / sellability: UNKNOWN
-
-## 4. BITCOINER — NO TRADE
-Mint: `CrZcKb8KQUAQuL7RwSjCbw6r4W9CYWCAQuMungUYZyc`
-Pool: `3XYTECX7GCMhriG5tm9ADeGqj3W1yPdm7yDLk6h4jjsC` | DEX: pumpswap
-Liquidity: $75,476 | Cap/FDV: $41,610 | Volume 1h: $35,870
-Buys/sells 1h: 79/43 | Change 1h: +19.5%
-Status reason: OHLCV unavailable or API error
-ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/3xytecx7gcmhrig5tm9adegqj3w1ypdm7ydlk6h4jjsc
-Holder risk / authorities / sellability: UNKNOWN
-
-## 5. SAT — NO TRADE
-Mint: `6NbLeQbCL9Riqp82dQwCft1Ki9B92SZ1xYkFuARV3X6H`
-Pool: `AitjCV1suTUhMaQ5SanfmQsE14R1jNJY4NSMTAjxqtTE` | DEX: raydium
-Liquidity: $17,764 | Cap/FDV: $66,136 | Volume 1h: $15,940
-Buys/sells 1h: 253/123 | Change 1h: +37.7%
-Status reason: OHLCV unavailable or API error
-ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/aitjcv1sutuhmaq5sanfmqse14r1jnjy4nsmtajxqtte
-Holder risk / authorities / sellability: UNKNOWN
-
 ### Data errors
 - Gecko trending_pools page 3: HTTPError
-- OHLCV LAURA: HTTPError: HTTP Error 429: Too Many Requests
-- OHLCV SCHROD: HTTPError: HTTP Error 429: Too Many Requests
-- OHLCV AVA: HTTPError: HTTP Error 429: Too Many Requests
 - OHLCV BITCOINER: HTTPError: HTTP Error 429: Too Many Requests
-- OHLCV SAT: HTTPError: HTTP Error 429: Too Many Requests
+- OHLCV TMC: HTTPError: HTTP Error 429: Too Many Requests
+- OHLCV STONK: HTTPError: HTTP Error 429: Too Many Requests
+- OHLCV neet: HTTPError: HTTP Error 429: Too Many Requests
+- OHLCV LAURA: HTTPError: HTTP Error 429: Too Many Requests
 
 ## ☕ Почерпи ме с кафе
 
