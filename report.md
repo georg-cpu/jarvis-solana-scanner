@@ -1,71 +1,72 @@
 # JARVIS SOLANA TREND SCANNER v2
-Проверка UTC: 2026-12-08T14:13:43+00:00
-Открити: 110 | Нови пулове (извадка): 86 | Двойки: 113 | Филтър: 10
+Проверка UTC: 2026-12-09T00:51:34+00:00
+Открити: 124 | Нови пулове (извадка): 80 | Двойки: 126 | Филтър: 12
 
 **Внимание: всички токени са с НЕПРОВЕРЕН on-chain rug риск. Нивата не са препоръки за сделки.**
 
 ### DEX coverage (observed tokens, not complete market)
-- pumpswap: 38
-- raydium: 9
+- pumpswap: 45
+- raydium: 14
 - meteora: 8
 - orca: 3
 
-## 1. QRL — WAIT
-Mint: `374WpWvUAR7a4FNvQQg1VsjtK8rAacekPubvzixSjwQW`
-Pool: `5G7ZkgVRMAfqwdSfwJP9qjYT1q1eqHkA9qQRnHH5HqnA` | DEX: pumpswap
-Liquidity: $172,800 | Cap/FDV: $130,033 | Volume 1h: $4,431,021
-Buys/sells 1h: 7775/3231 | Change 1h: +19.2%
-Status reason: M5 breakout + volume + M1 confirmation not all met
-ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/5g7zkgvrmafqwdsfwjp9qjyt1q1eqhka9qqrnhh5hqna
-Holder risk / authorities / sellability: UNKNOWN
-
-## 2. Fartcoin  — NO TRADE
-Mint: `9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump`
-Pool: `Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw` | DEX: raydium
-Liquidity: $3,700,373 | Cap/FDV: $60,037,231 | Volume 1h: $61,100
-Buys/sells 1h: 109/13 | Change 1h: -0.3%
-Status reason: Stale OHLCV data
-ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/bzc9nzfmqkxr6fz1dbph7bdf9broyef6pnzesp7v5iiw
-Holder risk / authorities / sellability: UNKNOWN
-
-## 3. STONK — NO TRADE
-Mint: `6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx`
-Pool: `AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg` | DEX: orca
-Liquidity: $916,784 | Cap/FDV: $54,981,226 | Volume 1h: $15,661
-Buys/sells 1h: 54/25 | Change 1h: +0.6%
+## 1. UEI — NO TRADE
+Mint: `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
+Pool: `ChnkwCm9vQZwNJgaYV4eQM95rn3PFFEa26CCHq8i9o2T` | DEX: pumpswap
+Liquidity: $60,976 | Cap/FDV: $858,354 | Volume 1h: $68,749
+Buys/sells 1h: 2495/672 | Change 1h: +27.6%
 Status reason: OHLCV unavailable or API error
 ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/afrddtgywcveqb1gxcahr8i48o6qtxyqksdvkeludehg
+Source: https://dexscreener.com/solana/chnkwcm9vqzwnjgayv4eqm95rn3pffea26cchq8i9o2t
 Holder risk / authorities / sellability: UNKNOWN
 
-## 4. PsyopAnime — NO TRADE
-Mint: `2nP9yKQNSGQy851iyawDvBkzkK2R2aqKArQCKc2gpump`
-Pool: `FpyosQzp5ijfrxqqBVNm67rfam7VsbVNAm7PUf8Yvt1c` | DEX: pumpswap
-Liquidity: $115,007 | Cap/FDV: $491,488 | Volume 1h: $10,648
-Buys/sells 1h: 95/53 | Change 1h: -9.7%
+## 2. RUMORS — NO TRADE
+Mint: `CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump`
+Pool: `FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb` | DEX: pumpswap
+Liquidity: $35,025 | Cap/FDV: $219,686 | Volume 1h: $543,655
+Buys/sells 1h: 7365/6568 | Change 1h: -10.0%
 Status reason: OHLCV unavailable or API error
 ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/fpyosqzp5ijfrxqqbvnm67rfam7vsbvnam7puf8yvt1c
+Source: https://dexscreener.com/solana/fktzppxejbqlnhbbqdqjyjbhmwmmcykzzmulbpk5x7gb
 Holder risk / authorities / sellability: UNKNOWN
 
-## 5. JOB — NO TRADE
-Mint: `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
-Pool: `HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8` | DEX: pumpswap
-Liquidity: $221,916 | Cap/FDV: $3,885,925 | Volume 1h: $34,027
-Buys/sells 1h: 421/332 | Change 1h: +4.8%
+## 3. BITCAT — NO TRADE
+Mint: `EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump`
+Pool: `SwXRqtT7AwkwfVJSrHKcXXbeHY8GX9J89Ciqyb2aSp8` | DEX: pumpswap
+Liquidity: $32,811 | Cap/FDV: $245,054 | Volume 1h: $56,515
+Buys/sells 1h: 6177/1798 | Change 1h: -8.0%
 Status reason: OHLCV unavailable or API error
 ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/hauvbmnthcfmg9srxmvz1gaxnpu955hkpdsasc2cx4c8
+Source: https://dexscreener.com/solana/swxrqtt7awkwfvjsrhkcxxbehy8gx9j89ciqyb2asp8
+Holder risk / authorities / sellability: UNKNOWN
+
+## 4. BP — NO TRADE
+Mint: `BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy`
+Pool: `6qz7THwQvcjF3HyDGLuKaLBUk6EyJKeZXZMWLAeiwfjd` | DEX: meteora
+Liquidity: $1,952,461 | Cap/FDV: $154,512,757 | Volume 1h: $33,577
+Buys/sells 1h: 41/19 | Change 1h: -0.5%
+Status reason: OHLCV unavailable or API error
+ENTRY / SL / TP: NOT CONFIRMED — no invented prices
+Source: https://dexscreener.com/solana/6qz7thwqvcjf3hydglukalbuk6eyjkezxzmwlaeiwfjd
+Holder risk / authorities / sellability: UNKNOWN
+
+## 5. CLAUDIA — NO TRADE
+Mint: `2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM`
+Pool: `Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr` | DEX: pumpswap
+Liquidity: $550,551 | Cap/FDV: $13,348,781 | Volume 1h: $30,144
+Buys/sells 1h: 332/171 | Change 1h: -1.8%
+Status reason: OHLCV unavailable or API error
+ENTRY / SL / TP: NOT CONFIRMED — no invented prices
+Source: https://dexscreener.com/solana/fe7bpdycs74gqicuf14hwgumtopkv1d9mdyvx5btohfr
 Holder risk / authorities / sellability: UNKNOWN
 
 ### Data errors
 - Gecko trending_pools page 3: HTTPError
-- New-pool pair lookup batch 1: TimeoutError
-- OHLCV STONK: HTTPError: HTTP Error 429: Too Many Requests
-- OHLCV PsyopAnime: HTTPError: HTTP Error 429: Too Many Requests
-- OHLCV JOB: HTTPError: HTTP Error 429: Too Many Requests
+- OHLCV UEI: HTTPError: HTTP Error 429: Too Many Requests
+- OHLCV RUMORS: HTTPError: HTTP Error 429: Too Many Requests
+- OHLCV BITCAT: HTTPError: HTTP Error 429: Too Many Requests
+- OHLCV BP: HTTPError: HTTP Error 429: Too Many Requests
+- OHLCV CLAUDIA: HTTPError: HTTP Error 429: Too Many Requests
 
 ## ☕ Почерпи ме с кафе
 
