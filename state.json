@@ -1,69 +1,68 @@
 {
-  "checked_at_utc": "2026-12-13T07:30:24+00:00",
-  "discovered_addresses": 108,
-  "new_pools_sampled": 72,
+  "checked_at_utc": "2026-12-13T23:05:45+00:00",
+  "discovered_addresses": 138,
+  "new_pools_sampled": 96,
   "gecko_source_counts": {
     "new_pools": 60,
     "trending_pools": 40
   },
   "dex_coverage": {
-    "pumpswap": 48,
-    "raydium": 7,
-    "meteora": 7,
-    "orca": 2
+    "pumpswap": 59,
+    "meteora": 4,
+    "raydium": 10
   },
-  "pairs": 112,
-  "qualified": 7,
+  "pairs": 140,
+  "qualified": 12,
   "candidates": [
+    {
+      "address": "CfKa7btUGXoGtXf21JkorqwgMFd9kMTeJ5ZXr9Vbpump",
+      "symbol": "SI",
+      "pool": "5nU5E67LTsMdi6TgnX7LCi7quEG9vMUxYzKXsJ7YtbTA",
+      "dex": "pumpswap",
+      "url": "https://dexscreener.com/solana/5nu5e67ltsmdi6tgnx7lci7queg9vmuxyzkxsj7ytbta",
+      "market_cap_usd": 94613.0,
+      "liquidity_usd": 19389.3,
+      "volume_h1_usd": 452783.06,
+      "buys_h1": 14702,
+      "sells_h1": 2468,
+      "price_change_h1_pct": 65.57,
+      "score": 99.8,
+      "signal": {
+        "status": "NO TRADE",
+        "reason": "Insufficient closed M5/M1 candles"
+      }
+    },
     {
       "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
       "symbol": "mihao",
       "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
       "dex": "pumpswap",
       "url": "https://dexscreener.com/solana/ho1asg6wgh1ffxdehrk2f4ggt1hoxo9s5jclmdqeyebz",
-      "market_cap_usd": 3058860.0,
-      "liquidity_usd": 217014.38,
-      "volume_h1_usd": 12483.71,
-      "buys_h1": 107,
-      "sells_h1": 47,
-      "price_change_h1_pct": -5.32,
-      "score": 53.5,
+      "market_cap_usd": 2938640.0,
+      "liquidity_usd": 212437.37,
+      "volume_h1_usd": 12122.68,
+      "buys_h1": 85,
+      "sells_h1": 43,
+      "price_change_h1_pct": -0.7,
+      "score": 50.5,
       "signal": {
         "status": "NO TRADE",
         "reason": "OHLCV unavailable or API error"
       }
     },
     {
-      "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-      "symbol": "STONK",
-      "pool": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
-      "dex": "orca",
-      "url": "https://dexscreener.com/solana/afrddtgywcveqb1gxcahr8i48o6qtxyqksdvkeludehg",
-      "market_cap_usd": 63588398.0,
-      "liquidity_usd": 1036997.51,
-      "volume_h1_usd": 79915.94,
-      "buys_h1": 105,
-      "sells_h1": 48,
-      "price_change_h1_pct": -2.91,
-      "score": 52.8,
-      "signal": {
-        "status": "NO TRADE",
-        "reason": "OHLCV unavailable or API error"
-      }
-    },
-    {
-      "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-      "symbol": "CLAUDIA",
-      "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "symbol": "Punch",
+      "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
       "dex": "pumpswap",
-      "url": "https://dexscreener.com/solana/fe7bpdycs74gqicuf14hwgumtopkv1d9mdyvx5btohfr",
-      "market_cap_usd": 11402664.0,
-      "liquidity_usd": 506694.6,
-      "volume_h1_usd": 21393.12,
-      "buys_h1": 119,
-      "sells_h1": 80,
-      "price_change_h1_pct": 1.22,
-      "score": 45.9,
+      "url": "https://dexscreener.com/solana/a6khmifzn9am7vkbtvp4fzny9bco2jp63r9dphaw1vrq",
+      "market_cap_usd": 2441210.0,
+      "liquidity_usd": 346254.53,
+      "volume_h1_usd": 105429.87,
+      "buys_h1": 590,
+      "sells_h1": 461,
+      "price_change_h1_pct": 6.08,
+      "score": 48.9,
       "signal": {
         "status": "NO TRADE",
         "reason": "OHLCV unavailable or API error"
@@ -75,31 +74,31 @@
       "pool": "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
       "dex": "meteora",
       "url": "https://dexscreener.com/solana/3avwfgz2urzh62b7lh7nsgjgymrmdb8n9lelvj6vdmon",
-      "market_cap_usd": 4630422.0,
-      "liquidity_usd": 173429.89,
-      "volume_h1_usd": 12313.85,
-      "buys_h1": 33,
-      "sells_h1": 25,
-      "price_change_h1_pct": -7.88,
-      "score": 44.1,
+      "market_cap_usd": 6105485.0,
+      "liquidity_usd": 227011.46,
+      "volume_h1_usd": 35090.72,
+      "buys_h1": 120,
+      "sells_h1": 117,
+      "price_change_h1_pct": 15.21,
+      "score": 48.2,
       "signal": {
         "status": "NO TRADE",
         "reason": "OHLCV unavailable or API error"
       }
     },
     {
-      "address": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-      "symbol": "JOB",
-      "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
-      "dex": "pumpswap",
-      "url": "https://dexscreener.com/solana/hauvbmnthcfmg9srxmvz1gaxnpu955hkpdsasc2cx4c8",
-      "market_cap_usd": 1841409.0,
-      "liquidity_usd": 157276.26,
-      "volume_h1_usd": 39235.19,
-      "buys_h1": 359,
-      "sells_h1": 344,
-      "price_change_h1_pct": -1.24,
-      "score": 43.4,
+      "address": "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr",
+      "symbol": "FLOAT",
+      "pool": "FJk9sajdc2Q4heRPPu3yLzkmf2ZByZkpiHQLv9e2bn5A",
+      "dex": "raydium",
+      "url": "https://dexscreener.com/solana/fjk9sajdc2q4herppu3ylzkmf2zbyzkpihqlv9e2bn5a",
+      "market_cap_usd": 1194086.0,
+      "liquidity_usd": 172227.2,
+      "volume_h1_usd": 17909.96,
+      "buys_h1": 114,
+      "sells_h1": 99,
+      "price_change_h1_pct": 10.84,
+      "score": 47.1,
       "signal": {
         "status": "NO TRADE",
         "reason": "OHLCV unavailable or API error"
@@ -109,10 +108,9 @@
   "errors": [
     "Gecko trending_pools page 3: HTTPError",
     "OHLCV mihao: HTTPError: HTTP Error 429: Too Many Requests",
-    "OHLCV STONK: HTTPError: HTTP Error 429: Too Many Requests",
-    "OHLCV CLAUDIA: HTTPError: HTTP Error 429: Too Many Requests",
+    "OHLCV Punch: HTTPError: HTTP Error 429: Too Many Requests",
     "OHLCV ETCHY: HTTPError: HTTP Error 429: Too Many Requests",
-    "OHLCV JOB: HTTPError: HTTP Error 429: Too Many Requests"
+    "OHLCV FLOAT: HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "limitations": [
     "Discovery combines DEX Screener promotion feeds and GeckoTerminal sampled new/trending pools; NOT whole-market coverage",
