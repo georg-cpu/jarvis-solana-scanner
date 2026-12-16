@@ -1,71 +1,72 @@
 # JARVIS SOLANA TREND SCANNER v2
-Проверка UTC: 2026-12-16T03:40:53+00:00
-Открити: 142 | Нови пулове (извадка): 98 | Двойки: 144 | Филтър: 13
+Проверка UTC: 2026-12-16T14:56:09+00:00
+Открити: 108 | Нови пулове (извадка): 78 | Двойки: 111 | Филтър: 10
 
 **Внимание: всички токени са с НЕПРОВЕРЕН on-chain rug риск. Нивата не са препоръки за сделки.**
 
 ### DEX coverage (observed tokens, not complete market)
-- pumpswap: 59
-- raydium: 11
-- meteora: 7
+- pumpswap: 48
+- raydium: 12
+- meteora: 5
 - orca: 1
 
-## 1. MIMI — NO TRADE
-Mint: `AcYu4BAEuaFpD5C9cnRYE7fv9fvkU8dSLdFqwPjqpump`
-Pool: `6KCyMUGCQjXZkSjN4zPrQdeo7eV1yD1zYKw4Yq9tzxHk` | DEX: pumpswap
-Liquidity: $17,227 | Cap/FDV: $79,998 | Volume 1h: $257,597
-Buys/sells 1h: 2615/552 | Change 1h: +44.4%
-Status reason: Insufficient closed M5/M1 candles
-ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/6kcymugcqjxzksjn4zprqdeo7ev1yd1zykw4yq9tzxhk
-Holder risk / authorities / sellability: UNKNOWN
-
-## 2. Freefall — NO TRADE
-Mint: `4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya`
-Pool: `CeW6VvgnhtqWSfmvV7HpvdFarioP4CYhyKGRZ6JgEjmX` | DEX: pumpswap
-Liquidity: $24,794 | Cap/FDV: $147,385 | Volume 1h: $201,322
-Buys/sells 1h: 3859/3047 | Change 1h: +7.6%
+## 1. BROK — NO TRADE
+Mint: `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
+Pool: `2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4` | DEX: pumpswap
+Liquidity: $68,371 | Cap/FDV: $431,736 | Volume 1h: $170,343
+Buys/sells 1h: 1158/980 | Change 1h: +5.5%
 Status reason: OHLCV unavailable or API error
 ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/cew6vvgnhtqwsfmvv7hpvdfariop4cyhykgrz6jgejmx
+Source: https://dexscreener.com/solana/2hazasb63kgthf2bvhomxosugwk8mvkdwudvxgnllkq4
 Holder risk / authorities / sellability: UNKNOWN
 
-## 3. TENEO — NO TRADE
-Mint: `9gfWp8yyJBm3RXRFcVn6JsJRA5JAvdNnUyq3prnQt7Lz`
-Pool: `6WbJqGLqiebCjMJfCptcEZvCrNMxmVgd2FxKuJJw2btv` | DEX: pumpswap
-Liquidity: $134,456 | Cap/FDV: $73,555 | Volume 1h: $52,479
-Buys/sells 1h: 159/71 | Change 1h: +18.5%
+## 2. ETCHY — NO TRADE
+Mint: `GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH`
+Pool: `3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN` | DEX: meteora
+Liquidity: $134,181 | Cap/FDV: $5,775,879 | Volume 1h: $51,490
+Buys/sells 1h: 152/86 | Change 1h: +29.2%
 Status reason: OHLCV unavailable or API error
 ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/6wbjqglqiebcjmjfcptcezvcrnmxmvgd2fxkujjw2btv
+Source: https://dexscreener.com/solana/3avwfgz2urzh62b7lh7nsgjgymrmdb8n9lelvj6vdmon
 Holder risk / authorities / sellability: UNKNOWN
 
-## 4. DMR — NO TRADE
-Mint: `63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump`
-Pool: `84ur2ZfNvubS6cw8WzRGFfiUQLioYw7c81NuR7ctfsh7` | DEX: pumpswap
-Liquidity: $77,939 | Cap/FDV: $1,067,335 | Volume 1h: $128,055
-Buys/sells 1h: 1853/1059 | Change 1h: -8.1%
+## 3. DEGO — NO TRADE
+Mint: `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
+Pool: `82g6Mib9zrKuJTT1itENfJRU5h6PBRrPr452bQXMaqDW` | DEX: raydium
+Liquidity: $97,885 | Cap/FDV: $2,528,368 | Volume 1h: $11,100
+Buys/sells 1h: 82/75 | Change 1h: +33.5%
 Status reason: OHLCV unavailable or API error
 ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/84ur2zfnvubs6cw8wzrgffiuqlioyw7c81nur7ctfsh7
+Source: https://dexscreener.com/solana/82g6mib9zrkujtt1itenfjru5h6pbrrpr452bqxmaqdw
 Holder risk / authorities / sellability: UNKNOWN
 
-## 5. Jesus — NO TRADE
-Mint: `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
-Pool: `6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby` | DEX: pumpswap
-Liquidity: $49,439 | Cap/FDV: $328,352 | Volume 1h: $28,234
-Buys/sells 1h: 385/195 | Change 1h: +32.9%
+## 4. jellyjelly — NO TRADE
+Mint: `FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump`
+Pool: `3bC2e2RxcfvF9oP22LvbaNsVwoS2T98q6ErCRoayQYdq` | DEX: raydium
+Liquidity: $4,069,369 | Cap/FDV: $68,187,166 | Volume 1h: $131,698
+Buys/sells 1h: 484/320 | Change 1h: +3.7%
 Status reason: OHLCV unavailable or API error
 ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby
+Source: https://dexscreener.com/solana/3bc2e2rxcfvf9op22lvbansvwos2t98q6ercroayqydq
+Holder risk / authorities / sellability: UNKNOWN
+
+## 5. Achi — NO TRADE
+Mint: `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
+Pool: `FXKT46S6or8Y9UgFoEBCHNfRZZH5rqGzFcWmgcMEwthw` | DEX: pumpswap
+Liquidity: $42,876 | Cap/FDV: $349,579 | Volume 1h: $61,566
+Buys/sells 1h: 1219/855 | Change 1h: +4.4%
+Status reason: OHLCV unavailable or API error
+ENTRY / SL / TP: NOT CONFIRMED — no invented prices
+Source: https://dexscreener.com/solana/fxkt46s6or8y9ugfoebchnfrzzh5rqgzfcwmgcmewthw
 Holder risk / authorities / sellability: UNKNOWN
 
 ### Data errors
 - Gecko trending_pools page 3: HTTPError
-- OHLCV Freefall: HTTPError: HTTP Error 429: Too Many Requests
-- OHLCV TENEO: HTTPError: HTTP Error 429: Too Many Requests
-- OHLCV DMR: HTTPError: HTTP Error 429: Too Many Requests
-- OHLCV Jesus: HTTPError: HTTP Error 429: Too Many Requests
+- OHLCV BROK: HTTPError: HTTP Error 429: Too Many Requests
+- OHLCV ETCHY: HTTPError: HTTP Error 429: Too Many Requests
+- OHLCV DEGO: HTTPError: HTTP Error 429: Too Many Requests
+- OHLCV jellyjelly: HTTPError: HTTP Error 429: Too Many Requests
+- OHLCV Achi: HTTPError: HTTP Error 429: Too Many Requests
 
 ## ☕ Почерпи ме с кафе
 
