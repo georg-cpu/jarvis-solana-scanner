@@ -1,118 +1,23 @@
 {
-  "checked_at_utc": "2026-12-17T02:49:10+00:00",
-  "discovered_addresses": 127,
-  "new_pools_sampled": 88,
+  "checked_at_utc": "2026-12-17T08:59:14+00:00",
+  "discovered_addresses": 44,
+  "new_pools_sampled": 96,
   "gecko_source_counts": {
     "new_pools": 60,
     "trending_pools": 40
   },
-  "dex_coverage": {
-    "pumpswap": 52,
-    "raydium": 16,
-    "meteora": 5,
-    "orca": 1
-  },
-  "pairs": 129,
-  "qualified": 13,
-  "candidates": [
-    {
-      "address": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
-      "symbol": "ASSTRA",
-      "pool": "4sJTpNb8yQthAaq3ixM3fxohG71kytBB6BF1nrwLR2Mi",
-      "dex": "pumpswap",
-      "url": "https://dexscreener.com/solana/4sjtpnb8yqthaaq3ixm3fxohg71kytbb6bf1nrwlr2mi",
-      "market_cap_usd": 698181.0,
-      "liquidity_usd": 93126.63,
-      "volume_h1_usd": 817108.1,
-      "buys_h1": 16156,
-      "sells_h1": 9382,
-      "price_change_h1_pct": 76.11,
-      "score": 109.2,
-      "signal": {
-        "status": "NO TRADE",
-        "reason": "OHLCV unavailable or API error"
-      }
-    },
-    {
-      "address": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
-      "symbol": "BROKBTC",
-      "pool": "85eEPG4CQ2oCpYZo1YkwgxFUYPnyADMvrwgEQmzbi5NC",
-      "dex": "pumpswap",
-      "url": "https://dexscreener.com/solana/85eepg4cq2ocpyzo1ykwgxfuypnyadmvrwgeqmzbi5nc",
-      "market_cap_usd": 743257.0,
-      "liquidity_usd": 56164.95,
-      "volume_h1_usd": 72910.09,
-      "buys_h1": 12808,
-      "sells_h1": 2641,
-      "price_change_h1_pct": -4.36,
-      "score": 62.4,
-      "signal": {
-        "status": "NO TRADE",
-        "reason": "OHLCV unavailable or API error"
-      }
-    },
-    {
-      "address": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
-      "symbol": "Pnut ",
-      "pool": "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i",
-      "dex": "raydium",
-      "url": "https://dexscreener.com/solana/4azrpnefcj7iw28rju5auyeqhycvdcnm8cswyl51ay9i",
-      "market_cap_usd": 7208270.0,
-      "liquidity_usd": 943429.98,
-      "volume_h1_usd": 59186.25,
-      "buys_h1": 320,
-      "sells_h1": 54,
-      "price_change_h1_pct": -8.1,
-      "score": 60.8,
-      "signal": {
-        "status": "NO TRADE",
-        "reason": "OHLCV unavailable or API error"
-      }
-    },
-    {
-      "address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
-      "symbol": "CATE",
-      "pool": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
-      "dex": "pumpswap",
-      "url": "https://dexscreener.com/solana/hmzvseemtzhhvznw9uwbag85hctmfnkbhzux16cy7ca3",
-      "market_cap_usd": 16509263.0,
-      "liquidity_usd": 1143855.38,
-      "volume_h1_usd": 11025.87,
-      "buys_h1": 57,
-      "sells_h1": 18,
-      "price_change_h1_pct": -0.51,
-      "score": 60.1,
-      "signal": {
-        "status": "NO TRADE",
-        "reason": "OHLCV unavailable or API error"
-      }
-    },
-    {
-      "address": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
-      "symbol": "ETCHY",
-      "pool": "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
-      "dex": "meteora",
-      "url": "https://dexscreener.com/solana/3avwfgz2urzh62b7lh7nsgjgymrmdb8n9lelvj6vdmon",
-      "market_cap_usd": 4550113.0,
-      "liquidity_usd": 100285.99,
-      "volume_h1_usd": 11558.54,
-      "buys_h1": 47,
-      "sells_h1": 20,
-      "price_change_h1_pct": -6.41,
-      "score": 54.9,
-      "signal": {
-        "status": "NO TRADE",
-        "reason": "OHLCV unavailable or API error"
-      }
-    }
-  ],
+  "dex_coverage": {},
+  "pairs": 0,
+  "qualified": 0,
+  "candidates": [],
   "errors": [
     "Gecko trending_pools page 3: HTTPError",
-    "OHLCV ASSTRA: HTTPError: HTTP Error 429: Too Many Requests",
-    "OHLCV BROKBTC: HTTPError: HTTP Error 429: Too Many Requests",
-    "OHLCV Pnut : HTTPError: HTTP Error 429: Too Many Requests",
-    "OHLCV CATE: HTTPError: HTTP Error 429: Too Many Requests",
-    "OHLCV ETCHY: HTTPError: HTTP Error 429: Too Many Requests"
+    "DEX batch 0: HTTPError",
+    "DEX batch 1: HTTPError",
+    "New-pool pair lookup batch 0: HTTPError",
+    "New-pool pair lookup batch 1: HTTPError",
+    "New-pool pair lookup batch 2: HTTPError",
+    "New-pool pair lookup batch 3: HTTPError"
   ],
   "limitations": [
     "Discovery combines DEX Screener promotion feeds and GeckoTerminal sampled new/trending pools; NOT whole-market coverage",
