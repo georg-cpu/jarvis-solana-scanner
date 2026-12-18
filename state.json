@@ -1,68 +1,33 @@
 {
-  "checked_at_utc": "2026-12-17T23:35:07+00:00",
-  "discovered_addresses": 137,
-  "new_pools_sampled": 100,
+  "checked_at_utc": "2026-12-18T02:43:42+00:00",
+  "discovered_addresses": 116,
+  "new_pools_sampled": 84,
   "gecko_source_counts": {
     "new_pools": 60,
     "trending_pools": 40
   },
   "dex_coverage": {
-    "pumpswap": 44,
+    "pumpswap": 55,
+    "raydium": 14,
     "meteora": 4,
-    "raydium": 15
+    "orca": 1
   },
-  "pairs": 137,
-  "qualified": 5,
+  "pairs": 118,
+  "qualified": 6,
   "candidates": [
     {
-      "address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
-      "symbol": "CATE",
-      "pool": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+      "address": "Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump",
+      "symbol": "Ollie",
+      "pool": "AtSa88jubpmpBWzq31RrdNgMJSbiGxSv7MZXX68y14yu",
       "dex": "pumpswap",
-      "url": "https://dexscreener.com/solana/hmzvseemtzhhvznw9uwbag85hctmfnkbhzux16cy7ca3",
-      "market_cap_usd": 16606744.0,
-      "liquidity_usd": 1160478.48,
-      "volume_h1_usd": 19773.91,
-      "buys_h1": 144,
-      "sells_h1": 26,
-      "price_change_h1_pct": 0.1,
-      "score": 60.2,
-      "signal": {
-        "status": "NO TRADE",
-        "reason": "OHLCV unavailable or API error"
-      }
-    },
-    {
-      "address": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
-      "symbol": "Fartcoin ",
-      "pool": "Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw",
-      "dex": "raydium",
-      "url": "https://dexscreener.com/solana/bzc9nzfmqkxr6fz1dbph7bdf9broyef6pnzesp7v5iiw",
-      "market_cap_usd": 68290313.0,
-      "liquidity_usd": 3855027.37,
-      "volume_h1_usd": 12761.32,
-      "buys_h1": 48,
-      "sells_h1": 22,
-      "price_change_h1_pct": -0.95,
-      "score": 51.9,
-      "signal": {
-        "status": "NO TRADE",
-        "reason": "OHLCV unavailable or API error"
-      }
-    },
-    {
-      "address": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-      "symbol": "JOB",
-      "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
-      "dex": "pumpswap",
-      "url": "https://dexscreener.com/solana/hauvbmnthcfmg9srxmvz1gaxnpu955hkpdsasc2cx4c8",
-      "market_cap_usd": 2052895.0,
-      "liquidity_usd": 175567.33,
-      "volume_h1_usd": 28052.4,
-      "buys_h1": 431,
-      "sells_h1": 376,
-      "price_change_h1_pct": 10.33,
-      "score": 47.5,
+      "url": "https://dexscreener.com/solana/atsa88jubpmpbwzq31rrdngmjsbigxsv7mzxx68y14yu",
+      "market_cap_usd": 83593.0,
+      "liquidity_usd": 20282.44,
+      "volume_h1_usd": 48265.06,
+      "buys_h1": 854,
+      "sells_h1": 642,
+      "price_change_h1_pct": 39.69,
+      "score": 63.8,
       "signal": {
         "status": "NO TRADE",
         "reason": "OHLCV unavailable or API error"
@@ -74,31 +39,67 @@
       "pool": "3bC2e2RxcfvF9oP22LvbaNsVwoS2T98q6ErCRoayQYdq",
       "dex": "raydium",
       "url": "https://dexscreener.com/solana/3bc2e2rxcfvf9op22lvbansvwos2t98q6ercroayqydq",
-      "market_cap_usd": 66997304.0,
-      "liquidity_usd": 4123881.75,
-      "volume_h1_usd": 28430.87,
+      "market_cap_usd": 67055403.0,
+      "liquidity_usd": 4083011.94,
+      "volume_h1_usd": 15171.92,
       "buys_h1": 77,
-      "sells_h1": 59,
-      "price_change_h1_pct": 0.57,
-      "score": 43.4,
+      "sells_h1": 12,
+      "price_change_h1_pct": -0.56,
+      "score": 60.0,
       "signal": {
         "status": "NO TRADE",
         "reason": "OHLCV unavailable or API error"
       }
     },
     {
-      "address": "AqiLGoAsmrXbaL5dS6NQWWyCua1c8nAYP4N1hj4p3Kch",
-      "symbol": "MDX",
-      "pool": "FV9z74ptTUMLfLGKjsYTywkVBqjXDCfMSEeMDcHpiPYg",
-      "dex": "meteora",
-      "url": "https://dexscreener.com/solana/fv9z74pttumlflgkjsytywkvbqjxdcfmseemdchpipyg",
-      "market_cap_usd": 229852.0,
-      "liquidity_usd": 36553.35,
-      "volume_h1_usd": 51676.93,
-      "buys_h1": 354,
-      "sells_h1": 244,
-      "price_change_h1_pct": -7.92,
-      "score": 42.4,
+      "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "symbol": "Punch",
+      "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+      "dex": "pumpswap",
+      "url": "https://dexscreener.com/solana/a6khmifzn9am7vkbtvp4fzny9bco2jp63r9dphaw1vrq",
+      "market_cap_usd": 769763.0,
+      "liquidity_usd": 194671.6,
+      "volume_h1_usd": 12588.67,
+      "buys_h1": 130,
+      "sells_h1": 65,
+      "price_change_h1_pct": -2.18,
+      "score": 50.8,
+      "signal": {
+        "status": "NO TRADE",
+        "reason": "OHLCV unavailable or API error"
+      }
+    },
+    {
+      "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "symbol": "CLAUDIA",
+      "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "dex": "pumpswap",
+      "url": "https://dexscreener.com/solana/fe7bpdycs74gqicuf14hwgumtopkv1d9mdyvx5btohfr",
+      "market_cap_usd": 12216306.0,
+      "liquidity_usd": 521787.22,
+      "volume_h1_usd": 68605.43,
+      "buys_h1": 396,
+      "sells_h1": 222,
+      "price_change_h1_pct": -6.3,
+      "score": 49.4,
+      "signal": {
+        "status": "NO TRADE",
+        "reason": "OHLCV unavailable or API error"
+      }
+    },
+    {
+      "address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "symbol": "TWO",
+      "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+      "dex": "pumpswap",
+      "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo",
+      "market_cap_usd": 1927501.0,
+      "liquidity_usd": 127325.53,
+      "volume_h1_usd": 10549.44,
+      "buys_h1": 104,
+      "sells_h1": 90,
+      "price_change_h1_pct": 1.03,
+      "score": 43.0,
       "signal": {
         "status": "NO TRADE",
         "reason": "OHLCV unavailable or API error"
@@ -107,11 +108,11 @@
   ],
   "errors": [
     "Gecko trending_pools page 3: HTTPError",
-    "OHLCV CATE: HTTPError: HTTP Error 429: Too Many Requests",
-    "OHLCV Fartcoin : HTTPError: HTTP Error 429: Too Many Requests",
-    "OHLCV JOB: HTTPError: HTTP Error 429: Too Many Requests",
+    "OHLCV Ollie: HTTPError: HTTP Error 429: Too Many Requests",
     "OHLCV jellyjelly: HTTPError: HTTP Error 429: Too Many Requests",
-    "OHLCV MDX: HTTPError: HTTP Error 429: Too Many Requests"
+    "OHLCV Punch: HTTPError: HTTP Error 429: Too Many Requests",
+    "OHLCV CLAUDIA: HTTPError: HTTP Error 429: Too Many Requests",
+    "OHLCV TWO: HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "limitations": [
     "Discovery combines DEX Screener promotion feeds and GeckoTerminal sampled new/trending pools; NOT whole-market coverage",
