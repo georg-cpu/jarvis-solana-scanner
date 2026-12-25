@@ -1,72 +1,71 @@
 # JARVIS SOLANA TREND SCANNER v2
-Проверка UTC: 2026-12-25T07:37:17+00:00
-Открити: 121 | Нови пулове (извадка): 100 | Двойки: 129 | Филтър: 8
+Проверка UTC: 2026-12-25T15:15:56+00:00
+Открити: 133 | Нови пулове (извадка): 106 | Двойки: 140 | Филтър: 14
 
 **Внимание: всички токени са с НЕПРОВЕРЕН on-chain rug риск. Нивата не са препоръки за сделки.**
 
 ### DEX coverage (observed tokens, not complete market)
-- pumpswap: 41
-- raydium: 16
+- pumpswap: 53
+- raydium: 18
 - meteora: 5
-- orca: 2
+- orca: 4
 
-## 1. ULTRON — NO TRADE
-Mint: `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
-Pool: `CexmE1mQ1Pkyj1USzE5i4Zca8GDNhuWyqk7sPvJmQjqv` | DEX: pumpswap
-Liquidity: $37,318 | Cap/FDV: $95,983 | Volume 1h: $260,723
-Buys/sells 1h: 11704/6420 | Change 1h: +14.7%
+## 1. TWO — NO TRADE
+Mint: `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+Pool: `HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo` | DEX: pumpswap
+Liquidity: $124,067 | Cap/FDV: $1,539,569 | Volume 1h: $35,979
+Buys/sells 1h: 296/113 | Change 1h: +7.8%
 Status reason: OHLCV unavailable or API error
 ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/cexme1mq1pkyj1usze5i4zca8gdnhuwyqk7spvjmqjqv
+Source: https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo
 Holder risk / authorities / sellability: UNKNOWN
 
-## 2. ZOGE — NO TRADE
-Mint: `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
-Pool: `uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye` | DEX: raydium
-Liquidity: $85,923 | Cap/FDV: $1,537,600 | Volume 1h: $44,606
-Buys/sells 1h: 1052/334 | Change 1h: +8.4%
+## 2. TROLL — NO TRADE
+Mint: `5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2`
+Pool: `4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama` | DEX: pumpswap
+Liquidity: $1,723,720 | Cap/FDV: $21,925,033 | Volume 1h: $21,145
+Buys/sells 1h: 60/20 | Change 1h: -3.4%
 Status reason: OHLCV unavailable or API error
 ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye
+Source: https://dexscreener.com/solana/4w2cysotx6czaugmmwg13hdpy4qemg2czekyeqyk9ama
 Holder risk / authorities / sellability: UNKNOWN
 
-## 3. CATE — NO TRADE
-Mint: `Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump`
-Pool: `HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3` | DEX: pumpswap
-Liquidity: $1,256,775 | Cap/FDV: $17,811,843 | Volume 1h: $26,849
-Buys/sells 1h: 79/36 | Change 1h: -1.9%
+## 3. neet — NO TRADE
+Mint: `Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump`
+Pool: `5wNu5QhdpRGrL37ffcd6TMMqZugQgxwafgz477rShtHy` | DEX: pumpswap
+Liquidity: $1,392,824 | Cap/FDV: $29,705,931 | Volume 1h: $11,637
+Buys/sells 1h: 48/11 | Change 1h: -1.2%
 Status reason: OHLCV unavailable or API error
 ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/hmzvseemtzhhvznw9uwbag85hctmfnkbhzux16cy7ca3
+Source: https://dexscreener.com/solana/5wnu5qhdprgrl37ffcd6tmmqzugqgxwafgz477rshthy
 Holder risk / authorities / sellability: UNKNOWN
 
-## 4. Pilly — NO TRADE
-Mint: `5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump`
-Pool: `vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D` | DEX: pumpswap
-Liquidity: $121,681 | Cap/FDV: $948,771 | Volume 1h: $11,746
-Buys/sells 1h: 177/136 | Change 1h: +4.7%
+## 4. TRUMP — NO TRADE
+Mint: `6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN`
+Pool: `3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9` | DEX: meteora
+Liquidity: $3,199,630 | Cap/FDV: $280,564,008 | Volume 1h: $13,932
+Buys/sells 1h: 43/19 | Change 1h: -1.6%
 Status reason: OHLCV unavailable or API error
 ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/vyvcaus1vbxvnjvsrlgvz6uh2rs2iqjttztlqwkgz9d
+Source: https://dexscreener.com/solana/3c5ye97hadpdxzehyq9cis8axr9anyrusczkze1ndbw9
 Holder risk / authorities / sellability: UNKNOWN
 
-## 5. WETH — NO TRADE
-Mint: `7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs`
-Pool: `HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF` | DEX: orca
-Liquidity: $3,278,801 | Cap/FDV: $136,450,601 | Volume 1h: $67,490
-Buys/sells 1h: 217/144 | Change 1h: -0.4%
+## 5. STONK — NO TRADE
+Mint: `6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx`
+Pool: `AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg` | DEX: orca
+Liquidity: $984,546 | Cap/FDV: $64,837,307 | Volume 1h: $15,919
+Buys/sells 1h: 171/81 | Change 1h: +0.3%
 Status reason: OHLCV unavailable or API error
 ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/hktfl7iwgkt5qhjywqkcdnzxscoh811k7akrmzjkccef
+Source: https://dexscreener.com/solana/afrddtgywcveqb1gxcahr8i48o6qtxyqksdvkeludehg
 Holder risk / authorities / sellability: UNKNOWN
 
 ### Data errors
-- Gecko trending_pools page 3: HTTPError
-- OHLCV ULTRON: HTTPError: HTTP Error 429: Too Many Requests
-- OHLCV ZOGE: HTTPError: HTTP Error 429: Too Many Requests
-- OHLCV CATE: HTTPError: HTTP Error 429: Too Many Requests
-- OHLCV Pilly: HTTPError: HTTP Error 429: Too Many Requests
-- OHLCV WETH: HTTPError: HTTP Error 429: Too Many Requests
+- OHLCV TWO: HTTPError: HTTP Error 429: Too Many Requests
+- OHLCV TROLL: HTTPError: HTTP Error 429: Too Many Requests
+- OHLCV neet: HTTPError: HTTP Error 429: Too Many Requests
+- OHLCV TRUMP: HTTPError: HTTP Error 429: Too Many Requests
+- OHLCV STONK: HTTPError: HTTP Error 429: Too Many Requests
 
 ## ☕ Почерпи ме с кафе
 
