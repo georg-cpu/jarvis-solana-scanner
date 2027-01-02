@@ -1,71 +1,71 @@
 # JARVIS SOLANA TREND SCANNER v2
-Проверка UTC: 2027-01-02T16:57:50+00:00
-Открити: 84 | Нови пулове (извадка): 82 | Двойки: 88 | Филтър: 6
+Проверка UTC: 2027-01-02T21:35:11+00:00
+Открити: 98 | Нови пулове (извадка): 67 | Двойки: 101 | Филтър: 9
 
 **Внимание: всички токени са с НЕПРОВЕРЕН on-chain rug риск. Нивата не са препоръки за сделки.**
 
 ### DEX coverage (observed tokens, not complete market)
-- pumpswap: 58
-- raydium: 9
-- meteora: 3
-- orca: 1
+- pumpswap: 55
+- raydium: 8
+- meteora: 1
 
-## 1. FCR — NO TRADE
-Mint: `bBZA9biDaEKRRT75bLfCWdyWcb1zd6K8AkfcXRQpump`
-Pool: `3k7XfG2eMsYye7FFthMsnUQWTE2mFSu2rt6795oksKXM` | DEX: pumpswap
-Liquidity: $796,024 | Cap/FDV: $1,465,831,953 | Volume 1h: $169,876
-Buys/sells 1h: 50/36 | Change 1h: -0.7%
-Status reason: Insufficient closed M5/M1 candles
+## 1. NYNM — NO TRADE
+Mint: `CkAuDjsWQysVnYqR2npvcohyD1BrvgF2Q4JLAeGwpump`
+Pool: `e2hPMKviuy7ZDqD3YJC3zYxdRh8jqims7EtwEjw69P8` | DEX: pumpswap
+Liquidity: $19,786 | Cap/FDV: $102,817 | Volume 1h: $192,327
+Buys/sells 1h: 3731/1155 | Change 1h: +74.8%
+Status reason: OHLCV unavailable or API error
 ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/3k7xfg2emsyye7ffthmsnuqwte2mfsu2rt6795okskxm
+Source: https://dexscreener.com/solana/e2hpmkviuy7zdqd3yjc3zyxdrh8jqims7etwejw69p8
 Holder risk / authorities / sellability: UNKNOWN
 
-## 2. CLAUDIA — NO TRADE
+## 2. CREATE — NO TRADE
+Mint: `8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump`
+Pool: `2tAzKnL58y3oanjkJuEQuHpS8X4GdAYB2eFejcqkDwSu` | DEX: pumpswap
+Liquidity: $67,872 | Cap/FDV: $506,865 | Volume 1h: $68,765
+Buys/sells 1h: 400/390 | Change 1h: +61.8%
+Status reason: OHLCV unavailable or API error
+ENTRY / SL / TP: NOT CONFIRMED — no invented prices
+Source: https://dexscreener.com/solana/2tazknl58y3oanjkjuequhps8x4gdayb2efejcqkdwsu
+Holder risk / authorities / sellability: UNKNOWN
+
+## 3. TROLL — NO TRADE
+Mint: `5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2`
+Pool: `4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama` | DEX: pumpswap
+Liquidity: $1,867,843 | Cap/FDV: $26,961,947 | Volume 1h: $23,940
+Buys/sells 1h: 29/11 | Change 1h: -0.7%
+Status reason: OHLCV unavailable or API error
+ENTRY / SL / TP: NOT CONFIRMED — no invented prices
+Source: https://dexscreener.com/solana/4w2cysotx6czaugmmwg13hdpy4qemg2czekyeqyk9ama
+Holder risk / authorities / sellability: UNKNOWN
+
+## 4. CLAUDIA — NO TRADE
 Mint: `2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM`
 Pool: `Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr` | DEX: pumpswap
-Liquidity: $341,893 | Cap/FDV: $4,849,760 | Volume 1h: $10,086
-Buys/sells 1h: 75/48 | Change 1h: +0.6%
+Liquidity: $368,354 | Cap/FDV: $5,531,739 | Volume 1h: $11,850
+Buys/sells 1h: 181/73 | Change 1h: -2.7%
 Status reason: OHLCV unavailable or API error
 ENTRY / SL / TP: NOT CONFIRMED — no invented prices
 Source: https://dexscreener.com/solana/fe7bpdycs74gqicuf14hwgumtopkv1d9mdyvx5btohfr
 Holder risk / authorities / sellability: UNKNOWN
 
-## 3. Max — NO TRADE
-Mint: `6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh`
-Pool: `3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ` | DEX: pumpswap
-Liquidity: $124,315 | Cap/FDV: $1,793,449 | Volume 1h: $19,481
-Buys/sells 1h: 164/161 | Change 1h: +2.4%
+## 5. USELESS — NO TRADE
+Mint: `Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk`
+Pool: `Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp` | DEX: raydium
+Liquidity: $2,452,140 | Cap/FDV: $94,047,579 | Volume 1h: $36,463
+Buys/sells 1h: 77/38 | Change 1h: +0.3%
 Status reason: OHLCV unavailable or API error
 ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/3muadn4xzimwhbuj3ehebrzpukupampf14sk1zwzdjoj
-Holder risk / authorities / sellability: UNKNOWN
-
-## 4. CBUCKS — NO TRADE
-Mint: `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-Pool: `B4Cp45PGifVM5FAXfh6AeV8QZ3eUNQnqGBw7KuC7MHnB` | DEX: pumpswap
-Liquidity: $222,593 | Cap/FDV: $3,433,371 | Volume 1h: $15,107
-Buys/sells 1h: 44/39 | Change 1h: -3.8%
-Status reason: OHLCV unavailable or API error
-ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb
-Holder risk / authorities / sellability: UNKNOWN
-
-## 5. SX3 — NO TRADE
-Mint: `E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump`
-Pool: `GGWswR4GS9ywAPwRggVTpH1fwyh955KtzCa7DuA2J1sB` | DEX: pumpswap
-Liquidity: $32,645 | Cap/FDV: $259,967 | Volume 1h: $18,117
-Buys/sells 1h: 592/293 | Change 1h: +12.3%
-Status reason: OHLCV unavailable or API error
-ENTRY / SL / TP: NOT CONFIRMED — no invented prices
-Source: https://dexscreener.com/solana/ggwswr4gs9ywapwrggvtph1fwyh955ktzca7dua2j1sb
+Source: https://dexscreener.com/solana/q2sphpduwfmg7m7wwrqklrn619caucfrsmhvjffodsp
 Holder risk / authorities / sellability: UNKNOWN
 
 ### Data errors
 - Gecko trending_pools page 3: HTTPError
+- OHLCV NYNM: HTTPError: HTTP Error 429: Too Many Requests
+- OHLCV CREATE: HTTPError: HTTP Error 429: Too Many Requests
+- OHLCV TROLL: HTTPError: HTTP Error 429: Too Many Requests
 - OHLCV CLAUDIA: HTTPError: HTTP Error 429: Too Many Requests
-- OHLCV Max: HTTPError: HTTP Error 429: Too Many Requests
-- OHLCV CBUCKS: HTTPError: HTTP Error 429: Too Many Requests
-- OHLCV SX3: HTTPError: HTTP Error 429: Too Many Requests
+- OHLCV USELESS: HTTPError: HTTP Error 429: Too Many Requests
 
 ## ☕ Почерпи ме с кафе
 
